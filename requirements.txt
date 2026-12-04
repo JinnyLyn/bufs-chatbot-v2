@@ -11,7 +11,7 @@ langchain-qdrant==1.2.0
 langchain-text-splitters==1.2.0
 langfuse==4.17.0
 langgraph==1.2.24
-docling==2.152.0
+docling==2.155.0
 pymupdf==1.28.2        # text-layer fallback for pages Docling drops on std::bad_alloc
 python-dotenv==1.2.4
 sentence-transformers==6.3.0
