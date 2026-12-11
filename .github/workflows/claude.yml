@@ -80,11 +80,11 @@ jobs:
       # The langfuse MCP server in .mcp.json runs via uvx, which GitHub-hosted
       # runners do not preinstall.
       - name: Install uv (for langfuse MCP)
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
       - name: Run Claude Code
         id: claude
-        uses: anthropics/claude-code-action@b316733c35db57a22f891345e735bf74e2ed4ac8 # v1
+        uses: anthropics/claude-code-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f # v1
         # .mcp.json expands ${LANGFUSE_*} from the process environment; repository
         # secrets only exist inside a workflow run and only where mapped explicitly.
         # The action loads and trusts the project .mcp.json on its own, but MCP
